@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">RuangPas</string>
+
+    <!-- Navigasi -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_catalog">Katalog</string>
+    <string name="nav_rooms">Ruangan</string>
+
+    <!-- Mode Studio -->
+    <string name="mode_2d">Denah 2D</string>
+    <string name="mode_3d">Ruang 3D</string>
+    <string name="action_add_furniture">Tambah Furniture</string>
+    <string name="action_reset_camera">Reset Kamera</string>
+    <string name="action_toggle_human">Skala 170 cm</string>
+    <string name="action_toggle_dimensions">Label Ukuran</string>
+    <string name="action_toggle_grid">Kisi 50 cm</string>
+    <string name="action_rotate_90">Putar 90°</string>
+    <string name="action_duplicate">Duplikat</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_done">Selesai</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_apply">Terapkan</string>
+    <string name="action_share_summary">Bagikan Ringkasan</string>
+
+    <!-- Status Ruang -->
+    <string name="label_room_area">Luas Ruangan</string>
+    <string name="label_used_area">Terpakai</string>
+    <string name="label_free_area">Sisa Ruang</string>
+    <string name="status_spacious">Lega</string>
+    <string name="status_comfortable">Pas &amp; Nyaman</string>
+    <string name="status_tight">Cukup Sempit</string>
+    <string name="status_collision">Ada Tabrakan</string>
+    <string name="status_out_of_bounds">Melebihi Dinding</string>
+
+    <!-- Dimensi -->
+    <string name="dim_length">Panjang</string>
+    <string name="dim_depth">Lebar</string>
+    <string name="dim_height">Tinggi</string>
+    <string name="dim_rotation">Rotasi</string>
+    <string name="dim_color">Warna &amp; Bahan</string>
+    <string name="dim_unit_cm">cm</string>
+    <string name="dim_unit_m2">m²</string>
+
+    <!-- Katalog -->
+    <string name="catalog_title">Katalog Furniture</string>
+    <string name="catalog_subtitle">Pilih model atau buat ukuran custom sesuai produk toko</string>
+    <string name="catalog_custom_cta">Buat Ukuran Custom</string>
+    <string name="catalog_add_to_room">Letakkan</string>
+
+    <!-- Ruangan & Ringkasan -->
+    <string name="rooms_title">Kelola Ruangan</string>
+    <string name="rooms_subtitle">Simpan ukuran rumah pembeli &amp; cek kecocokan furniture</string>
+    <string name="rooms_new_cta">Ruangan Baru</string>
+    <string name="rooms_saved_section">Ruangan Tersimpan</string>
+    <string name="rooms_templates_section">Template Cepat</string>
+    <string name="summary_title">Ringkasan untuk Pembeli</string>
+</resources>
